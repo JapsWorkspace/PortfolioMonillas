@@ -1,0 +1,26 @@
+html{scroll-behavior:smooth}
+.site-nav a,.button,.text-link,.contact-button,.activity-card-link,.activity-detail>a{transition:color .2s ease,background-color .2s ease,border-color .2s ease,transform .2s ease,opacity .2s ease}
+.brand-mark{position:relative;overflow:hidden;border-radius:3px;transition:transform .25s ease,box-shadow .25s ease}
+.brand-mark .mark-j,.brand-mark .mark-p{position:absolute;color:#fff;font-family:var(--font);font-weight:800;line-height:1;letter-spacing:-.1em}
+.brand-mark .mark-j{left:7px;bottom:3px;font-size:20px;z-index:1}
+.brand-mark .mark-p{right:9px;top:3px;font-size:17px;opacity:.95}
+.brand:hover .brand-mark{transform:rotate(-7deg) scale(1.06);box-shadow:0 0 22px rgba(229,70,58,.32)}
+.site-nav a:not(.nav-contact){position:relative}
+.site-nav a:not(.nav-contact):after{content:"";position:absolute;left:0;right:100%;bottom:-5px;height:1px;background:var(--red);transition:right .22s ease}
+.site-nav a:not(.nav-contact):hover:after,.site-nav a:not(.nav-contact):focus-visible:after{right:0}
+.featured-project,.project-card,.credential-block,.activity-detail,.feature-panel{transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease,background-color .28s ease}
+.project-card:hover,.activity-detail:hover{transform:translateY(-4px);border-color:rgba(229,70,58,.58);box-shadow:0 16px 38px rgba(0,0,0,.18)}
+.featured-project:hover{border-color:rgba(229,70,58,.65);box-shadow:0 20px 55px rgba(0,0,0,.18)}
+.feature-panel:hover{transform:translateY(-3px);border-color:#744047;box-shadow:0 13px 32px rgba(0,0,0,.24)}
+.credential-block:hover{border-color:rgba(229,70,58,.42)}
+.button-primary:hover,.contact-button:hover{box-shadow:0 8px 25px rgba(229,70,58,.23)}
+.menu-toggle{transition:background-color .2s ease,border-color .2s ease,transform .2s ease}
+.menu-toggle:hover{background:#211719;border-color:#8d4146;transform:translateY(-1px)}
+.motion-item{transition:opacity .62s ease,transform .62s cubic-bezier(.2,.7,.2,1);transition-delay:var(--motion-delay,0ms)}
+.motion-pending{opacity:0;transform:translateY(20px)}
+.motion-pending.is-visible{opacity:1;transform:translateY(0)}
+.activity-detail:target{animation:target-pulse .75s ease-out}
+@keyframes target-pulse{0%{box-shadow:0 0 0 0 rgba(229,70,58,.32)}100%{box-shadow:0 0 0 12px rgba(229,70,58,0)}}
+@media(max-width:680px){.site-nav a:not(.nav-contact):after{display:none}.site-nav a:hover{padding-left:8px;color:#ff8b80}.featured-project:hover,.project-card:hover,.activity-detail:hover,.feature-panel:hover{transform:none}.hero-actions{gap:13px 20px}.hero-actions .button{padding:11px 14px}.contact-row{align-items:flex-start}}
+@media(max-width:440px){.hero h1{font-size:clamp(42px,12.8vw,58px)}.hero-actions{align-items:flex-start}.hero-actions .text-link{padding:8px 0}.featured-topline,.featured-bottom{font-size:7px;gap:10px}.section-heading h2{font-size:35px}.activity-heading>span{font-size:7px}.contact h2{font-size:39px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important;transition-delay:0ms!important}.motion-pending{opacity:1;transform:none}}
